@@ -821,11 +821,14 @@ I enjoy active networking (matching people, organizations and ideas), public spe
 
 <a name="press"></a>
 ## In the press 
+ 
   * November 20, 2026 [Input - das Fachmagazin der Neo One AG, Ausgabe Dezember 2/2026](https://www.neo-one.ch/input/): "**Eine hoffnungsvolle, humane Zukunft mit KI ist möglich**. Thilo Stadelmann, einer der profiliertesten Experten der Schweizer KI-Forschung über Chancen und Bedrohung: 'KI nimmt uns nicht unsere Freiheiten und Fähigkeiten – aber wir können sie freiwillig abgeben, und das gilt es zu vermeiden.'"
 
   * October 25, 2026 [20 Minuten](https://www.20min.ch/story/ki-risiken-professor-hinterfragt-warnungen-vor-weltuntergang-103654491): "**'Die meisten Ängste stammen aus der Sci-Fi-Literatur'**. Wird KI die Menschheit auslöschen? Professor widerspricht." 
   
   * October 22, 2026 [kath.ch](https://www.kath.ch/newsd/menschlichkeit-im-zeitalter-der-kuenstlich-intelligenten-roboter/): "**Menschlichkeit im Zeitalter der künstlich intelligenten Roboter**: Angefangen aber hatte der Dienstag mit einem fulminanten Referat von Thilo Stadelmann."
+  
+  * October 20, 2026 [EKS Blog](https://www.eks-eers.ch/2026/10/20/was-ki-ist-und-was-nicht/): "**Was KI ist – und was nicht**: Was ist künstliche Intelligenz – und was glauben wir, dass sie ist? An der EKS-Tagung "Ghost in the Machine" zeigte KI-Forscher Thilo Stadelmann, welche weltanschaulichen Annahmen hinter verbreiteten KI-Erzählungen stehen. Für die Kirchen eröffnet sich damit eine Chance, hoffnungsvolle Zukunftsbilder einzubringen."
 
   * September 28, 2026 [Aargauer Zeitung, etc.](https://www.aargauerzeitung.ch/leben/ki-fehler-im-geheimdienstbericht-haette-us-angriff-ausgeloest-ld.4237855): "**Warum KI Nashörner manchmal noch für Affen hält.** Ein KI-Fehler in einem Geheimdienstbericht hätte beinahe einen US-Angriff ausgelöst. KI-Forscher Thilo Stadelmann erklärt, warum Halluzinationen nicht einfach verschwinden."
   
